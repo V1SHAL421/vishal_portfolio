@@ -16,7 +16,7 @@ const CONFIG = {
   role: "Machine Learning Software Engineer",
   location: "London, UK",
   tagline:
-    "I build agentic AI systems that automate real-world workflows.",
+    "I build ML systems. My favourite part is watching someone use them.",
   summary:
     "I'm a Machine Learning Software Engineer at Amazon, specialising in Forward Deployed AI engineering — partnering directly with stakeholders to turn manual, high-friction workflows into production AI systems. I'm currently on the AI Ops Integration team, automating supply chain processes with agentic AI and computer vision, while driving R&D (research and development) at the intersection of both.",
   headshot: "/profile_pic.jpeg",
@@ -31,8 +31,8 @@ const CONFIG = {
     // { label: "Amadeus", value: "Software Development Engineer Intern -> ETL & Event‑Driven systems" },
     // { label: "Denr (Fintech)", value: "Co‑founder and CTO -> React Native/Golang mobile application" },
     // { label: "MSci Computer Science in King's College London", value: "First Class Honours (2021-2025)" },
-    { label: "Amazon", value: "Data Engineer Intern | Presented to senior finance leadership (3 levels below the CEO of Amazon)" },
-    { label: "Amadeus", value: "Software Engineer Intern | ETL and Event-Driven Systems" },
+    { label: "Amazon", value: "Machine Learning Engineer | Building AI/ML projects that save millions" },
+    { label: "TP ICAP", value: "AI Engineer | Built 3 projects in 5 months automating back office workflows" },
     { label: "Denr (Fintech)", value: "Co‑founder | React Native/Golang mobile application" },
     { label: "King's College London", value: "First Class Honours | 2025" },
   ],
