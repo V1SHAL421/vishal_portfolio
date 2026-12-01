@@ -128,6 +128,13 @@ const CONFIG = {
       link: "https://github.com/pytest-dev/pytest/pull/14246",
       tags: ["Python", "Type Hinting", "Open Source"],
     },
+    {
+      title: "JAX",
+      contribution: "Fixed callable detrend in jax.scipy.signal.stft, csd and welch",
+      description: "Fixed a bug where callable detrend functions received segments with transposed axes, causing results to diverge from SciPy. Corrected the axis handling to match scipy.signal and added a regression test against SciPy.",
+      link: "https://github.com/jax-ml/jax/pull/42636",
+      tags: ["Python", "JAX", "Signal Processing", "Open Source"],
+    },
   ],
   experience: [
     {
