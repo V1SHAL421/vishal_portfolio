@@ -135,6 +135,13 @@ const CONFIG = {
       link: "https://github.com/jax-ml/jax/pull/42636",
       tags: ["Python", "JAX", "Signal Processing", "Open Source"],
     },
+    {
+      title: "Narwhals",
+      contribution: "Fixed Dask unique(keep=\"none\") dropping null keys",
+      description: "Fixed a bug where Dask's unique(keep=\"none\") silently dropped rows with null keys, because the grouping step ignored nulls. Changed the grouping to count null keys, matching the other backends, and added tests across all backends.",
+      link: "https://github.com/narwhals-dev/narwhals/pull/4292",
+      tags: ["Python", "Dask", "pandas", "Open Source"],
+    },
   ],
   experience: [
     {
