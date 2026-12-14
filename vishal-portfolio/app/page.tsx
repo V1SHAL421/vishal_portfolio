@@ -13,12 +13,12 @@ export default function Portfolio() {
 // Edit the content in the config below; no need to touch the components.
 const CONFIG = {
   name: "Vishal Kumar",
-  role: "Machine Learning Software Engineer",
+  role: "Machine Learning Engineer",
   location: "London, UK",
   tagline:
     "I build ML systems. My favourite part is watching someone use them.",
   summary:
-    "I'm a Machine Learning Software Engineer at Amazon, specialising in Forward Deployed AI engineering — partnering directly with stakeholders to turn manual, high-friction workflows into production AI systems. I'm currently on the AI Ops Integration team, automating supply chain processes with agentic AI and computer vision, while driving R&D (research and development) at the intersection of both.",
+    "I'm a Machine Learning Engineer at Amazon, specialising in Forward Deployed AI engineering — partnering directly with stakeholders to turn manual, high-friction workflows into production AI systems. I'm currently on the AI Ops Integration team, automating supply chain processes with agentic AI and computer vision, while driving R&D (research and development) at the intersection of both.",
   headshot: "/profile_pic.jpeg",
   email: "vishalmkumar3@gmail.com",
   links: {
@@ -146,13 +146,16 @@ const CONFIG = {
   experience: [
     {
       company: "Amazon",
-      role: "Machine Learning Software Engineer",
+      role: "Machine Learning Engineer",
       period: "September 2026–Present",
       summary:
-        "Automating supply chain processes using agentic AI and computer vision as part of the AI Ops Integration team.",
+        "Building AI systems for supply chain and risk management as part of the AI Ops Integration team, while writing multiple research papers.",
       bullets: [
-        "Partnering with internal supply chain stakeholders to identify and automate manual operational processes using agentic AI and computer vision.",
-        "Diving into research on applying agentic AI and computer vision techniques to supply chain problem spaces.",
+        "Building a root cause analysis tool for supply chain defects, powered by a knowledge graph.",
+        "Adding two new features to a rodent infestation prediction model.",
+        "Building an MCP layer and knowledge base for risk managers on the risk management platform.",
+        "Built the risk management platform's approvals components across multiple objects, cut page load times by 50%, and improved the UI/UX.",
+        "Writing multiple research papers; the first covers alarms and thresholds for AI agents when the underlying model changes.",
       ],
     },
     {
@@ -364,7 +367,7 @@ const Pill = ({ children }: { children: React.ReactNode }) => (
                 {CONFIG.tagline}
               </motion.h1>
               <p className="mt-4 text-muted-foreground">
-                Currently working as a Machine Learning Software Engineer on Amazon&apos;s AI Ops Integration team.
+                Currently working as a Machine Learning Engineer on Amazon&apos;s AI Ops Integration team.
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {CONFIG.software_skills.map((s) => (
